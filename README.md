@@ -4,7 +4,7 @@ I build and test language and search systems. Most of my work comes back to one 
 
 - MSc Artificial Intelligence (Distinction), City St George's, University of London
 - BSc Computer Science, Seoul National University
-- Working on image segmentation for manufacturing data
+- Previously worked on image segmentation for manufacturing data
 - Based in London. English and Korean
 
 ## Selected work
