@@ -9,7 +9,7 @@ I build and test language and search systems. Most of my work comes back to one 
 
 ## Selected work
 
-**Multilingual policy search agent** (MSc dissertation)<br>
+**[Multilingual policy search agent](https://github.com/lenyakim/multilingual-policy-search)** (MSc dissertation)<br>
 Search APIs miss or misrank government policy documents, especially outside English. I diagnosed how three commercial APIs fail across six countries, then designed a query expansion and reranking protocol that raised precision in the top 10 results about 3.7 times. The evaluation uses 716 graded documents, with an LLM judge checked against my own blind labels (Cohen's κ = 0.62).
 
 **How robust is a sentiment classifier?** (team project)<br>
@@ -27,7 +27,7 @@ A neural network class for CIFAR-10 and a PyTorch CNN that sorts sports balls in
 **Model serving with ONNX and FastAPI** (personal project)<br>
 INT8 quantisation and a FastAPI inference service.
 
-**[NarrativeSound](https://github.com/lenyakim/INM716)**<br>
+**[NarrativeSound](https://github.com/lenyakim/narrative-sound)**<br>
 Turning classic novels into briefs for AI-generated music, using entity extraction, sentiment arcs and image captioning.
 
 ## Web projects
